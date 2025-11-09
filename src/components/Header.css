@@ -1,0 +1,127 @@
+/* Navbar styling */
+.navbar {
+    width: 100%;
+    z-index: 9999;
+    background-color: #418087 !important;
+    /* PC/Tablet: Fixed height */
+    height: 80px; 
+    min-height: 80px; 
+    display: flex;
+    align-items: center; 
+}
+
+/* Logo */
+.logo-img {
+    height: 100px; 
+    /* Logo ko Navbar ki height se thora kam rakhein taake woh andar fit ho sake */
+    max-height: 500px; 
+    width: auto;
+    object-fit: contain;
+    margin-right: 1.5rem; 
+}
+
+/* Links (PC Styles) */
+.nav-link {
+    font-weight: bold;
+    margin-right: 1.5rem; 
+    color: black !important;
+    position: relative;
+    text-decoration: none;
+    padding-bottom: 5px; 
+}
+
+/* Permanent underline below links (PC only) */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0; 
+    height: 1px;
+    width: 100%;
+    background-color: black;
+}
+.nav-link:hover{
+    transform: scale(1.1); 
+    color: yellow !important;
+}
+
+/* Search bar (PC Styles) */
+.search-input {
+    border-radius: 2rem; 
+    padding: 0.375rem 1.5rem; 
+    width: 250px; 
+    border: 1px solid #ccc; 
+}
+
+/* Login icon (PC Styles) */
+.login-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* PC par color */
+    color: white !important; 
+}
+
+.login-icon:hover {
+    transform: scale(1.2);
+    color: yellow !important;
+}
+
+/* ---------------------------------------------------- */
+/* RESPONSIVE FIXES (Mobile: max-width 991px) */
+/* ---------------------------------------------------- */
+
+@media (max-width: 991px) {
+    
+    /* FIX 1: Navbar height ko 'auto' karein taake menu khulne par content ko dhakel de */
+    .navbar {
+        height: auto !important; 
+        min-height: 95px; /* Collapsed state ki min height */
+    }
+
+    /* FIX 2: Links ko white colour dein taake background par dikhein */
+    .nav-link {
+        margin-right: 0;
+        padding: 0.5rem 0; 
+        color: white !important; 
+    }
+    
+    /* Logo size mobile par chota karein */
+    .logo-img {
+        height: 35px; 
+        max-height: 35px;
+    }
+    
+    /* FIX 3: Navbar Collapse Content ki padding aur margin theek karein */
+    .navbar-collapse {
+        align-items: flex-start; /* Links will start from the left */
+        /* Padding around the menu content for spacing */
+        padding: 0 1rem 10px 1rem; 
+        margin-top: 0; /* Remove extra top margin */
+    }
+    
+    /* FIX 4: Search Bar aur Login Icon ko theek se dikhane ke liye */
+    form.d-flex {
+        /* Search bar aur login icon ko space between use kar ke theek karein */
+        justify-content: space-between; 
+        width: 100%; 
+        flex-wrap: nowrap;
+        margin-top: 10px;
+    }
+    
+    /* Search bar width mobile par */
+    .search-input {
+        width: 80%; 
+        margin-bottom: 0; /* No bottom margin needed */
+    }
+
+    /* Login Icon mobile par */
+    .login-icon {
+        color: white !important; 
+    }
+    
+    /* Hide the permanent underline on mobile links */
+    .nav-link::after {
+        display: none; 
+    }
+}

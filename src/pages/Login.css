@@ -1,0 +1,203 @@
+/* Body/Container Styling */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #f0f2f5; /* Light background as shown in image */
+}
+
+.login-card {
+    display: flex;
+    width: 900px; /* Max width for PC/Web */
+    max-width: 100%;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden; /* To keep the image border-radius contained */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ------------------------------------------------ */
+/* Left Panel (Form) Styling */
+/* ------------------------------------------------ */
+
+.login-form-panel {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.login-form {
+    width: 100%;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 15px 15px 45px; /* Left padding for icon */
+    border: none;
+    background-color: #FFF2EF;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: background-color 0.3s;
+    caret-color: black;
+    color: black;
+}
+
+.input-icon {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 18px;
+}
+
+/* Link Text */
+.login-link-text {
+    font-size: 14px;
+    text-align: right;
+    margin-bottom: 25px;
+}
+.login-link {
+    color: #55589a; /* Custom link color */
+    text-decoration: none;
+    font-weight: 600;
+}
+.login-link:hover {
+    text-decoration: underline;
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.primary-btn {
+    background-color: yellowgreen !important; /* Blue color */
+    color: white;
+    margin-bottom: 15px;
+}
+.primary-btn:hover {
+    background-color: #4a90e2 !important;
+}
+
+.or-text {
+    text-align: center;
+    color: #aaa;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.google-btn {
+    background-color: white;
+    color: #555;
+    border: 1px solid green !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.google-btn:hover {
+    background-color: blue !important;
+}
+
+
+/* ------------------------------------------------ */
+/* Right Panel (Image) Styling */
+/* ------------------------------------------------ */
+
+.login-image-panel {
+    flex: 1;
+    background: url('https://images.unsplash.com/photo-1555546252-a27907572d47?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+    position: relative;
+    min-height: 450px; /* Ensure image panel has some height */
+    border-radius: 0 15px 15px 0; /* Match card radius */
+}
+
+.image-overlay-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.image-overlay-text h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.image-overlay-text h2 {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.image-overlay-text p {
+    font-style: italic;
+    font-size: 14px;
+}
+
+/* ------------------------------------------------ */
+/* Mobile Responsiveness (Screen size < 768px) */
+/* ------------------------------------------------ */
+
+@media (max-width: 768px) {
+    .login-container {
+        padding: 0; /* Remove padding on small screens */
+    }
+    .login-card {
+        flex-direction: column;
+        border-radius: 0; /* Full screen card on mobile */
+        min-height: 100vh;
+        box-shadow: none;
+    }
+    
+    /* Image panel will be hidden on mobile to save space */
+    .login-image-panel {
+        display: none;
+    }
+
+    /* Form panel will take up the entire screen height */
+    .login-form-panel {
+        padding: 30px 20px;
+        justify-content: flex-start; /* Align content to top */
+    }
+    
+    .title {
+        text-align: center;
+        margin-top: 30px;
+    }
+    
+    /* Login link alignment fix for mobile */
+    .login-link-text {
+        text-align: center;
+    }
+}

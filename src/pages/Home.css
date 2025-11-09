@@ -1,0 +1,117 @@
+/* Note: Agar Inika aur Jeju Hallasan fonts aapke system ya project mein load nahi ho rahe, 
+         to browser default font istemaal karega. */
+
+/* ------------------------------------------------ */
+/* Main Hero Section Styling */
+/* ------------------------------------------------ */
+
+.hero-section {
+    /* Background Image display properties */
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    
+    /* Height and Layout */
+    min-height: 85vh; /* Thori zyada height di taake achha dikhe */
+    width: 100%;
+    
+    /* Content Centering */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    /* Dark overlay for text contrast (Image mein jaisa hai) */
+    position: relative;
+}
+
+/* Optional: To mimic the dark overlay, hum content ko z-index denge */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); /* Dark overlay */
+    z-index: 1;
+}
+
+.hero-content {
+    /* Content layer upar rakha */
+    z-index: 2; 
+    max-width: 600px;
+    padding: 20px;
+}
+
+/* ------------------------------------------------ */
+/* Text Styling */
+/* ------------------------------------------------ */
+
+.hero-title {
+    /* 🔑 Title Color: 17F0E9 (Cyan/Teal) */
+    color: #17F0E9; 
+    font-size: 48px;
+    font-weight: 700;
+    /* 🔑 Title Font: Inika (Agar system mein available ho) */
+    font-family: 'Inika', serif; 
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    /* 🔑 Heading Color: White */
+    color: white; 
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 450px;
+    margin: 0 auto 30px auto;
+    /* 🔑 Heading Font: Inika (Agar system mein available ho) */
+    font-family: 'Inika', serif; 
+}
+
+/* ------------------------------------------------ */
+/* Button Styling */
+/* ------------------------------------------------ */
+
+.hero-button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    /* 🔑 Button Font: Jeju Hallasan (Agar system mein available ho) */
+    font-family: 'Jeju Hallasan', cursive; 
+
+    /* 🔑 Linear Gradient Background: 0F5D66 aur 737373 ka mixture */
+    background: linear-gradient(to right, #0F5D66, #737373);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-button:hover {
+    /* Hover effect */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ------------------------------------------------ */
+/* Mobile Responsiveness */
+/* ------------------------------------------------ */
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 70vh;
+    }
+    .hero-title {
+        font-size: 36px;
+    }
+    .hero-description {
+        font-size: 16px;
+    }
+    .hero-button {
+        padding: 10px 20px;
+    }
+}

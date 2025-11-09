@@ -1,0 +1,110 @@
+/* src/pages/Services.css */
+
+/* Main Container: White Background */
+.services-page-container {
+    /* White background set as requested */
+    background-color: white !important;
+    min-height: 80vh; /* Achha look dene ke liye */
+}
+
+/* Main Heading */
+.services-main-heading {
+    /* Image mein dark teal/black jaisa font color tha, white background ke liye black use kiya */
+    color: #000; 
+    font-family: serif; /* Image jaisa formal look dene ke liye */
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+/* Common Text Styling */
+.service-title,
+.offering-title {
+    /* Image mein use hone wala font/color */
+    color: #11363B; /* Dark teal/blackish color */
+    font-family: 'Times New Roman', serif;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.service-title {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.service-icon {
+    margin-right: 10px;
+    font-size: 1.8rem;
+}
+
+.service-description {
+    /* Text color for readability on white background */
+    color: #444; 
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Full Servicing Offering Section (Right Side) */
+.offering-section {
+    /* Image mein dikhne wale dark teal background ko border mein use kiya */
+    background-color: #f8f9fa; /* Thora light shade */
+    border: 1px solid #418087; 
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    height: 100%; /* Column height ke barabar */
+    width: 100%;
+}
+
+.offering-title {
+    font-size: 1.8rem;
+    color: #418087; /* Image background jaisa dark teal */
+    border-bottom: 2px solid #418087;
+    padding-bottom: 5px;
+}
+
+.offering-list {
+    list-style: none; /* Remove default bullets */
+    padding-left: 0;
+}
+
+.offering-list li {
+    font-size: 1.1rem;
+    color: #222;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.check-icon {
+    /* Image mein dikhne wale checkmark ka color */
+    color: #38761d; 
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+/* Learn More Button */
+.learn-more-button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    
+    /* Button ke gray/teal gradient ko mimic kiya */
+    background: linear-gradient(to right, #ccc, #e0e0e0);
+    color: #000;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.learn-more-button:hover {
+    background: linear-gradient(to right, #ddd, #f0f0f0);
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .offering-section {
+        margin-top: 30px; /* Mobile par upar se thori jagah */
+    }
+}

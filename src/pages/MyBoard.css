@@ -1,0 +1,86 @@
+/* src/pages/MyBoard.css */
+
+.myboard-page-container {
+  background-color: white;
+  min-height: 100vh;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.myboard-main-heading {
+  font-family: 'Times New Roman', serif;
+  color: black;
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.myboard-sub-heading {
+  font-family: 'Times New Roman', serif;
+  color: black;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+/* 🟢 Match Gallery card look */
+.myboard-card {
+  background-color: #356a70; /* same as Gallery card */
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.myboard-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Same image styling as Gallery */
+.myboard-img {
+  width: 100%;
+  height: 250px; /* uniform height */
+  object-fit: cover;
+  display: block;
+}
+
+/* 🗑️ Stylish circular remove button */
+.myboard-remove-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(to right, #e66465, #d32f2f);
+  color: white;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  z-index: 10;
+  opacity: 0.9;
+}
+
+.myboard-remove-btn:hover {
+  transform: scale(1.1);
+  opacity: 1;
+  background: linear-gradient(to right, #f06292, #b71c1c);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .myboard-main-heading {
+    font-size: 2.2rem;
+  }
+  .myboard-img {
+    height: 200px;
+  }
+}

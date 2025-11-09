@@ -1,0 +1,157 @@
+/* Import requested fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Judson:wght@400;700&family=Kurale&display=swap');
+
+:root {
+  --accent: #8ABEB9;
+  --text: #000000;
+  --placeholder: #808080;
+}
+
+/* Page background and center alignment */
+.contact-page {
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  box-sizing: border-box;
+}
+
+/* Inner content container */
+.contact-inner {
+  max-width: 920px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Title (Kurale font) */
+.contact-title {
+  font-family: 'Kurale', serif;
+  color: var(--text);
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+/* Subtitle (Judson font) */
+.contact-sub {
+  font-family: 'Judson', serif;
+  color: var(--text);
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+/* Contact Card */
+.contact-card {
+  margin: 0 auto;
+  background: var(--accent);
+  border-radius: 15px;
+  padding: 24px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+  max-width: 720px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Inputs row (side by side) */
+.inputs-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Input groups */
+.col-left,
+.col-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.email-label {
+  font-family: 'Judson', serif;
+  color: var(--text);
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* Input fields */
+.contact-input {
+  width: 100%;
+  height: 42px;
+  border-radius: 10px;
+  border: none;
+  padding: 0 14px;
+  outline: none;
+  font-size: 0.95rem;
+  font-family: 'Judson', serif;
+  color: var(--text);
+  background-color: white; /* ✅ white background */
+  caret-color: var(--text);
+  box-sizing: border-box;
+}
+
+/* Placeholder */
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: var(--placeholder);
+  font-family: 'Judson', serif;
+}
+
+/* Message box */
+.message-box {
+  text-align: left;
+}
+
+.contact-textarea {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  border: none;
+  padding: 12px 14px;
+  resize: vertical;
+  font-family: 'Judson', serif;
+  background-color: white; /* ✅ white background */
+  color: var(--text);
+  caret-color: var(--text);
+  outline: none;
+}
+
+/* Submit button */
+.contact-submit {
+  width: 100%;
+  height: 48px;
+  border-radius: 10px;
+  border: 2px solid black;
+  font-family: 'Judson', serif;
+  font-weight: bold;
+  font-size: 1rem;
+  background-color: var(--accent);
+  color: black;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-submit:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .inputs-row {
+    flex-direction: column;
+  }
+
+  .contact-title {
+    font-size: 2.2rem;
+  }
+
+  .contact-card {
+    padding: 18px;
+  }
+}

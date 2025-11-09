@@ -1,0 +1,91 @@
+/* ------------------------------------------------ */
+/* Main Footer Styling */
+/* ------------------------------------------------ */
+
+.main-footer {
+    width: 100%;
+    background-color: black;
+    color: white; /* Default text color for the footer */
+    padding: 0; /* Padding will be inside footer-content */
+    font-family: Arial, sans-serif; /* Web-safe font */
+}
+
+
+
+.footer-content {
+    display: flex;
+    justify-content: space-between; /* Space out the columns */
+    max-width: 1200px; /* Max width jaisa aam taur par websites mein hota hai */
+    margin: 0 auto;
+    padding: 40px 20px; /* Top/bottom padding and side padding */
+    gap: 30px; /* Space between columns */
+}
+
+/* ------------------------------------------------ */
+/* Column Styling */
+/* ------------------------------------------------ */
+
+.footer-col {
+    flex: 1; /* Har column ko equal width milegi */
+    min-width: 250px; /* Minimum width for PC view */
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.icon-placeholder {
+    /* Icons ki styling - image mein icons thore rounded aur shaded hain */
+    /* Aap yahan sirf icon color de rahe hain, jaisa aapne image mein diya tha */
+    margin-bottom: 10px;
+}
+
+/* Headings (About Us) */
+.footer-col h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: white; /* Text color */
+    margin-bottom: 15px;
+}
+
+/* Paragraph Text Styling */
+.footer-col p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+    color: white; /* Text color */
+}
+
+/* About Us specific description styling */
+.about-us p {
+    max-width: 90%; /* Description ko thora chota rakha */
+}
+
+
+/* ------------------------------------------------ */
+/* Mobile Responsiveness (Stacking Columns) */
+/* ------------------------------------------------ */
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column; /* Columns will stack vertically */
+        padding: 30px 20px;
+        gap: 30px; /* Space between stacked columns */
+    }
+    
+    .footer-col {
+        /* Mobile par full width lenge */
+        width: 100%; 
+        min-width: 100%;
+        /* Mobile par content ko center align karein (jaisa aam taur par hota hai) 
+           Agar left align rakhna hai to yeh teen properties remove kar dein */
+        text-align: center;
+        align-items: center; 
+    }
+    
+    /* Center align the description text on mobile */
+    .about-us p {
+        text-align: center;
+        max-width: 100%;
+    }
+}
